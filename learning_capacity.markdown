@@ -8,7 +8,9 @@ permalink: /learning_capacity/
 <section class="bg-gray-light py-5 fade-in-center">
   <div class="container-lg p-responsive text-center">
     <h2 class="alt-h2 mb-4">Learning & Capacity Building</h2>
+    <!-- CMS:section id=learning_capacity_learning_capacity_building -->
     <p class="lead">This section is under development. E-learning and training resources for PathCalc will be available soon.</p>
+    <!-- /CMS:section -->
     <a href="{{ site.baseurl }}/coming_soon.html" class="btn btn-outline-primary sky-blue-accent mt-3">Coming Soon →</a>
   </div>
 </section>

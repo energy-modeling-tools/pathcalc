@@ -8,21 +8,31 @@ permalink: /applications/
 <section class="bg-gray-light py-5 fade-in-center">
   <div class="container-lg p-responsive">
     <h2 class="alt-h2 mb-4 text-center">Applications of PathCalc</h2>
+    <!-- CMS:section id=application_applications_of_pathcalc -->
     <p class="text-center">PathCalc is designed to be replicable across countries and adaptable to government, industry, and academic contexts. Examples include:</p>
+    <!-- /CMS:section -->
 
     <h3 class="alt-h3 mt-5">Governments</h3>
+    <!-- CMS:section id=application_governments -->
     <p>Used in Laos and Viet Nam to support energy transition planning and visualisation of low-carbon pathways.</p>
+    <!-- /CMS:section -->
 
     <h3 class="alt-h3 mt-5">Academia</h3>
+    <!-- CMS:section id=application_academia -->
     <p>Provides a bridge between quantitative modelling (OSeMOSYS) and accessible scenario communication for teaching and research.</p>
+    <!-- /CMS:section -->
 
+    <!-- CMS:section id=application_academia_2 -->
     <ul>
       <li><a href="https://pathcalc.github.io/pathcalc-web/?scenario=avoid%3A2%3Bshift%3A3%3Bimprove%3A4%3Btransform%3A4%3Bcosts%3A2" target="_blank">Laos Transport Pathways</a></li>
       <li><em>Viet Nam Pathways – TBC</em></li>
     </ul>
+    <!-- /CMS:section -->
 
     <h3 class="alt-h3 mt-5">Industry and Think Tanks</h3>
+    <!-- CMS:section id=application_industry_and_think_tanks -->
     <p>PathCalc supports dialogue and transparency in transition planning by visualising system trade-offs and co-benefits across policy options.</p>
+    <!-- /CMS:section -->
 
 <!--
 <section class="container-lg p-responsive py-4 py-md-6 my-lg-6">

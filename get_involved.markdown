@@ -8,14 +8,18 @@ permalink: /contact/
 <section class="bg-gray-light py-5 fade-in-center">
   <div class="container-lg p-responsive text-center">
     <h2 class="alt-h2 mb-4">Get Involved</h2>
+    <!-- CMS:section id=get_involved_get_involved -->
     <p>Follow the development and updates of PathCalc through our GitHub repository.</p>
+    <!-- /CMS:section -->
 
     {% include forum_cta.html %}
 
     <a href="https://github.com/PathCalc" target="_blank" class="btn btn-primary btn-lg mb-3">Visit PathCalc on GitHub →</a>
 
     <div class="social-links mt-4">
+      <!-- CMS:section id=get_involved_get_involved_2 -->
       <p class="text-gray">Additional channels will be added soon.</p>
+      <!-- /CMS:section -->
     </div>
   </div>
 </section>
